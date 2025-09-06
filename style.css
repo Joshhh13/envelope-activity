@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(156, 190, 190);
+    
+}
+.canvas-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+canvas{
+    cursor: pointer;
+}
